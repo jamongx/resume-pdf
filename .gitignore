@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Poetry
+dist/
+
+# Playwright
+/test-results/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Generated output
+*.pdf

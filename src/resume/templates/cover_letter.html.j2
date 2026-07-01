@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @page {
+      size: Letter;
+      margin: 0.375in 0.5in 0.375in 0.5in;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Carlito', 'Calibri', 'Arial', sans-serif;
+      font-size: 10.5pt;
+      color: #000;
+      background: #fff;
+      line-height: 1.5;
+    }
+
+    .cover-letter p {
+      margin-bottom: 4px;
+    }
+    .cl-spacer {
+      height: 8px;
+    }
+    .cl-section-title {
+      font-weight: bold;
+      margin-top: 12px;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="cover-letter">
+    {{ cover_letter_html }}
+  </div>
+</body>
+</html>
